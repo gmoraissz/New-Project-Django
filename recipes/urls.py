@@ -1,7 +1,8 @@
 from django.urls import path
-from recipes.views import *
+from . import views 
 
 
 urlpatterns = [
-    path('', home, name='home'), # Home page
+    path('', views.home),
+    path('recipes/<int:id>/', views.recipe),
 ]
