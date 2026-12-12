@@ -1,0 +1,32 @@
+The following recipe photos are local copies from Wikimedia Commons.
+The cards crop the images with CSS for display.
+
+feijoada.jpg
+  "Feijoada (Brazilian dish), São Luís, Maranhão" by Ridiculopathy
+  CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+  Source: https://commons.wikimedia.org/wiki/File:Feijoada_(Brazilian_dish),_S%C3%A3o_Lu%C3%ADs,_Maranh%C3%A3o.jpg
+
+coxinha.jpg
+  "Coxinha - iguaria brasileira 01" by Sintegrity
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+  Source: https://commons.wikimedia.org/wiki/File:Coxinha_-_iguaria_brasileira_01.jpg
+
+pao-de-queijo.jpg
+  "Pão de Queijo (Brazilian Cheese Bread)" by Joy
+  CC BY 2.0: https://creativecommons.org/licenses/by/2.0/
+  Source: https://commons.wikimedia.org/wiki/File:P%C3%A3o_de_Queijo_(Brazilian_Cheese_Bread).jpg
+
+brigadeiro.jpg
+  "Brigadeiros" by Rodrigogomesonetwo
+  CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+  Source: https://commons.wikimedia.org/wiki/File:Brigadeiros.jpg
+
+moqueca.jpg
+  "Moqueca, Ilha de Maré" by Turismo Bahia
+  CC BY-SA 2.0: https://creativecommons.org/licenses/by-sa/2.0/
+  Source: https://commons.wikimedia.org/wiki/File:Moqueca-_Ilha_de_Mar%C3%A9._Foto_Tatiana_Azeviche_Setur_(31969364150).jpg
+
+churrasco.jpg
+  "Churrasco brasileiro" by Luiz Felipe Sousa Oliveira
+  Public domain
+  Source: https://commons.wikimedia.org/wiki/File:Churrasco_brasileiro.jpg
